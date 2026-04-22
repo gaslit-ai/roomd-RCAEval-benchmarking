@@ -1,0 +1,19 @@
+{
+  "name": "roomd-rcaeval-benchmarking",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaslit-ai/roomd-RCAEval-benchmarking.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gaslit-ai/roomd-RCAEval-benchmarking/issues"
+  },
+  "homepage": "https://github.com/gaslit-ai/roomd-RCAEval-benchmarking#readme"
+}
